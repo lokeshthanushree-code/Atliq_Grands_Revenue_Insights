@@ -38,11 +38,22 @@ To provide meaningful business insights by analyzing hotel revenue and performan
 - Analyzing business performance using data visualization.
 
 ## Project Screenshots
-The `Dashboard-Screenshots` folder contains:
-- Dashboard Overview
-- KPI Analysis
-- Property-Level Analysis
-- Key Metrics Trend
+## Project Screenshots
+
+### 1. Dashboard Overview
+![AtliQ Grands Dashboard](Dashboard%20Screenshots/Atliq_Grands%20Dashboard.png)
+
+### 2. KPI Analysis
+![KPI Analysis](Dashboard%20Screenshots/KPI_Analysis.png)
+
+### 3. Revenue Trend Analysis
+![Trend by Revenue](Dashboard%20Screenshots/Trend_by_Revenue.png)
+
+### 4. Key Metrics Trend
+![Trends by Key Metrics](Dashboard%20Screenshots/Trends_by_Key%20Metrics.png)
+
+### 5. Property-Level Analysis
+![Property by Key Metrics](Dashboard%20Screenshots/property_by_Key%20metrics.png)
 
 **Project Category:** Data Analytics / Business Intelligence
 
