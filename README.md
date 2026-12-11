@@ -38,7 +38,6 @@ To provide meaningful business insights by analyzing hotel revenue and performan
 - Analyzing business performance using data visualization.
 
 ## Project Screenshots
-## Project Screenshots
 
 ### 1. Dashboard Overview
 ![AtliQ Grands Dashboard](Dashboard%20Screenshots/Atliq_Grands%20Dashboard.png)
